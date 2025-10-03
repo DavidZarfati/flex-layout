@@ -1,0 +1,30 @@
+.container{
+    display: flex;
+    height: 300px;
+    gap: 10px;
+}
+
+.menu{
+    background-color: aqua;
+    flex-basis: 100px;
+    height: 60%;
+}
+
+.main{
+    background-color: palevioletred;
+flex-basis: 400px;
+}
+
+.header{
+    height: 80px;
+    background-color: blue;
+    margin-bottom: 10px;
+    width: 620px;
+}
+
+.footer{
+        height: 50px;
+    background-color: blue;
+    margin-top: 10px;
+    width: 620px;
+}
